@@ -1,6 +1,6 @@
 # 濱江實中｜114 學年度社區行動成果展示
 
-獨立的 GitHub Pages 靜態網站，包含 34 組專案。
+獨立的 GitHub Pages 靜態網站，目前展示 30 組專案（29 組有海報，1 組待補）。
 
 ## 發布方式
 在 Settings → Pages → Build and deployment 選擇 Deploy from a branch，分支 main，目錄 / (root)，按 Save。

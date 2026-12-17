@@ -51,12 +51,6 @@
     "context": "全球化和可持續發展"
   },
   {
-    "id": 8,
-    "title": "與鳥同行",
-    "categories": "環境生態保育",
-    "atl": "思考 Thinking"
-  },
-  {
     "id": 9,
     "title": "月下三桶",
     "categories": "環境清潔行動、校園設施改善",
@@ -134,11 +128,6 @@
     "atl": "思考 Thinking、社交 Social、研究 Research"
   },
   {
-    "id": 20,
-    "title": "MPCGA",
-    "atl": "思考 Thinking、研究 Research"
-  },
-  {
     "id": 21,
     "title": "綠美化校園",
     "categories": "校園設施改善、環境生態保育",
@@ -193,11 +182,6 @@
     "atl": "思考 Thinking、研究 Research"
   },
   {
-    "id": 29,
-    "title": "創世紀",
-    "atl": "思考 Thinking、交流 Communication、研究 Research"
-  },
-  {
     "id": 30,
     "title": "桌具保護計畫",
     "categories": "校園設施改善",
@@ -224,10 +208,5 @@
     "categories": "文化交流與藝術創作",
     "goal": "美化字體，讓學生主動閱讀",
     "atl": "社交 Social、思考 Thinking"
-  },
-  {
-    "id": 34,
-    "title": "一時興起",
-    "atl": "思考 Thinking、自我管理 Self-management、交流 Communication"
   }
 ]
