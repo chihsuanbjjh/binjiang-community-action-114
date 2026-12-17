@@ -1,9 +1,92 @@
-<!doctype html>
-<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>114學年度｜濱江社區行動成果展示</title>
-<link rel="stylesheet" href="style.css"></head>
-<body><header><nav class="wrap"><a href="#top">✳ 濱江 · 社區行動</a><div class="links"><a href="#projects">探索專案</a><a href="#about">關於</a></div></nav></header>
-<main id="top"><section class="hero"><div class="wrap"><div class="hero-grid"><div><span class="eyebrow">114 學年度 · 八年級社區行動</span><h1>114學年度<br><em>社區行動</em></h1><p class="lead">從觀察社區需求，到提出行動方案，讓學習真正發生。</p><a class="cta" href="#projects">探索社區專案 ↗</a></div><div id="cover" class="hero-cover"><strong>在地探究<br>永續參與</strong><small>BINJIANG · COMMUNITY ACTION</small></div></div><div class="stats"><div class="stat"><b id="n-projects"></b>專案</div><div class="stat"><b id="n-categories"></b>專案類別</div><div class="stat"><b>114</b>學年度</div></div></div></section>
-<section id="projects" class="section"><div class="wrap"><h2>探索社區專案</h2><p>以關鍵字、專案類別、全球背景或 ATL／學習者特質紀錄探索。</p><div class="filters"><label>關鍵字<input id="search" type="search" placeholder="搜尋專案或目標"></label><label>專案類別<select id="category"></select></label><label>全球背景<select id="context"></select></label><label>ATL／學習者特質<select id="atl"></select></label></div><p id="result" class="result" aria-live="polite">載入專案中…</p><div id="grid" class="grid"></div></div></section>
-<section id="about" class="about"><div class="wrap"><div class="about-panel"><h2>關於社區行動</h2><p>透過社區需求探究、行動規劃與反思，培養關懷、合作及解決問題的能力。本頁為114學年度專案公開展示版，僅呈現專案主題及學習相關資訊，不公開個別學生姓名、座號、成績與評語。</p></div></div></section></main><footer><div class="wrap">臺北市濱江實驗國民中學｜114 學年度社區行動</div></footer>
-<dialog id="dialog" aria-labelledby="detail-title"><div class="modal-head"><strong>專案詳情</strong><button type="button" class="close" id="close" aria-label="關閉詳情">×</button></div><div class="modal-body" id="modal-body"></div></dialog>
-<script src="script.js" defer></script></body></html>
+<!doctype html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>八年級社區行動成果展示｜114 學年度</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css?v=2"></head><body>
+  <header class="site-header canva-header">
+   <div class="wrap nav-inner">
+    <a class="brand canva-link" href="#top" aria-label="八年級社區行動成果展示，返回首頁"><span class="brand-mark">✳</span><span>八年級 · 社區行動</span></a>
+    <nav class="canva-menu" aria-label="主要導覽">
+     <a class="canva-link" href="#top">首頁</a><a class="canva-link" href="#projects">探索專案</a><a class="canva-link" href="#about">關於資料</a><a class="nav-cta canva-link" href="#projects">開始探索 ↗</a>
+    </nav>
+   </div>
+  </header>
+  <main id="top">
+   <section class="hero canva-section" aria-labelledby="hero-title">
+    <div class="wrap">
+     <div class="hero-grid">
+      <div>
+       <span class="eyebrow canva-text">114 學年度 · 八年級社區行動</span>
+       <h1 id="hero-title">114學年度
+        <br>
+        <em>社區行動</em></h1>
+       <p class="hero-copy canva-text">從觀察社區需求，到提出行動方案，讓學習真正發生。</p>
+       <a class="primary-btn canva-button" href="#projects">探索社區專案 <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-visual">
+       <div id="project-cover" class="cover-placeholder cover-gallery canva-panel" aria-label="114學年度社區行動成果展示封面">
+        <div class="cover-content">
+         <span class="cover-overline canva-text">114 ACADEMIC YEAR · COMMUNITY ACTION</span><strong class="cover-title canva-text">114學年度 
+          <br>社區行動</strong><span class="cover-rule" aria-hidden="true"></span><span class="cover-subtitle canva-text">從研究與思考出發，讓每一步行動 
+          <br>成為社區裡真實的改變。</span><span class="cover-edition canva-tag">八年級專案成果展示 ↗</span>
+        </div>
+       </div>
+       <span id="cover-caption" class="cover-caption canva-tag">研究、思考、行動</span>
+       <div class="floating-stamp canva-tag">
+        看見問題
+        <br>
+        開始行動 ✦
+       </div>
+      </div>
+     </div>
+     <div id="stats" class="stats" aria-label="專案統計摘要"></div>
+    </div>
+   </section>
+   <section id="projects" class="projects canva-section" aria-labelledby="projects-title">
+    <div class="wrap">
+     <div class="section-top">
+      <div>
+       <p class="section-kicker canva-text">OUR PROJECTS / 專案一覽</p>
+       <h2 id="projects-title">每一份行動，都有故事。</h2>
+      </div><button type="button" id="filter-toggle" class="filter-toggle" aria-expanded="false" aria-controls="filter-panel">搜尋與篩選 ＋</button>
+     </div>
+     <div id="filter-panel" hidden><div class="tools">
+      <div class="search-wrap">
+       <label for="project-search">關鍵字搜尋</label>
+       <div class="search-box">
+        <span aria-hidden="true">⌕</span><input id="project-search" class="canva-input" type="search" placeholder="搜尋主題、目標或類別…" autocomplete="off">
+       </div>
+      </div>
+     </div>
+     <div class="filter-controls canva-panel">
+      <div class="filter-control">
+       <label for="category-filter">專案類別</label><select id="category-filter" class="canva-dropdown"></select>
+      </div>
+      <div class="filter-control">
+       <label for="context-filter">全球背景</label><select id="context-filter" class="canva-dropdown"></select>
+      </div>
+      <div class="filter-control">
+       <label for="atl-filter">ATL／學習者特質</label><select id="atl-filter" class="canva-dropdown"></select>
+      </div>
+      
+      
+      <div class="filter-control">
+       <label for="sort-select">排序</label><select id="sort-select" class="canva-dropdown"><option value="id">專案編號</option><option value="title">主題名稱</option></select>
+      </div>
+     </div>
+     </div><p id="result-count" class="result-count" aria-live="polite">載入專案中…</p><div id="project-grid" class="grid canva-container"></div>
+    </div>
+   </section>
+   <section id="about" class="about canva-section" aria-labelledby="about-title">
+    <div class="wrap">
+     <div class="about-panel canva-panel">
+      <p class="section-kicker canva-text">ABOUT THIS ARCHIVE</p>
+      <h2 id="about-title">讓每個好點子，都被看見。</h2>
+      <p class="canva-text">本頁依提供的 114 學年度八年級社區行動資料整理，展示專案類別、行動目標、全球背景與 ATL／學習者特質。資料未提供的欄位標示「尚未填寫」。公開版不列學生姓名、座號、個別成績或評語。</p>
+     </div>
+    </div>
+   </section>
+  </main>
+  <footer class="canva-footer">
+   <div class="wrap footer-inner">
+    <span>© 八年級社區行動成果展示 · 114 學年度</span><span>從觀察開始，讓行動發生。</span>
+   </div>
+  </footer>
+<dialog id="detail-dialog" class="modal canva-panel" aria-labelledby="modal-title"><div class="modal-header"><strong>專案詳情</strong><button id="modal-close" type="button" class="modal-close canva-button" aria-label="關閉專案詳情">×</button></div><div id="modal-body"></div></dialog>
+<script src="script.js?v=2" defer></script></body></html>
