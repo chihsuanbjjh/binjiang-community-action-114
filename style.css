@@ -69,3 +69,8 @@ dialog#detail-dialog{
   .modal-header{padding:10px 12px}
   .modal-content{padding:16px 16px 26px}
 }
+
+/* v1.1.5: borderless close icon; retain a 44px touch target */
+#modal-close{appearance:none;border:0!important;outline:none;background:transparent!important;box-shadow:none!important;border-radius:0;color:#35291e;width:44px;height:44px;padding:0;display:grid;place-items:center;font-size:32px;font-weight:400;line-height:1;}
+#modal-close:focus,#modal-close:focus-visible,#modal-close:hover,#modal-close:active{border:0!important;outline:none!important;box-shadow:none!important;background:transparent!important;}
+#modal-close:focus-visible{color:#a94e32;}
