@@ -1,0 +1,233 @@
+[
+  {
+    "id": 1,
+    "title": "拾海之廢",
+    "categories": "環境清潔行動、永續發展與資源循環",
+    "goal": "宣傳淨灘、將海廢分類回收再利用；讓大眾理解海廢不只來自海灘，也來自日常生活；減少海灘垃圾並持續改善",
+    "atl": "積極探究 Inquirer、及時反思 Reflective",
+    "context": "全球化和可持續發展"
+  },
+  {
+    "id": 2,
+    "title": "魚菜共生2.0 Pro",
+    "categories": "環境生態保育、永續發展與資源循環",
+    "goal": "循環利用種植蔬菜並維持魚群生存；利用水生植物吸收魚類糞便，循環水資源；手工完成魚菜共生系統",
+    "atl": "思考 Thinking、自我管理 Self-management、研究 Research",
+    "context": "全球化和可持續發展"
+  },
+  {
+    "id": 3,
+    "title": "迷你風電機",
+    "categories": "科技與創新應用、永續發展與資源循環",
+    "goal": "希望推廣迷你風力發電機，在停電時使用儲存電力直到搜救隊抵達"
+  },
+  {
+    "id": 4,
+    "title": "看見差異，學會尊重",
+    "categories": "多元尊重與平權倡議",
+    "goal": "建立 Instagram 與 Threads 帳號，每週發文、回覆留言並互動；製作模擬同性戀者處境的遊戲，讓遊玩者更能同理",
+    "context": "個人與文化表達"
+  },
+  {
+    "id": 5,
+    "title": "希望街角",
+    "categories": "社區關懷與公益服務、多元尊重與平權倡議",
+    "goal": "減少偏見與歧視；讓大眾了解無家者的難處與真實需求",
+    "atl": "思考 Thinking、自我管理 Self-management、研究 Research、社交 Social、交流 Communication",
+    "context": "特徵／認同和關係"
+  },
+  {
+    "id": 6,
+    "title": "爪印社區",
+    "categories": "動物保護與關懷",
+    "goal": "研究行動後更了解流浪動物議題；以行動支持動物理念；透過倡議讓人們了解流浪動物"
+  },
+  {
+    "id": 7,
+    "title": "魚菜共生2.0",
+    "categories": "環境生態保育、永續發展與資源循環、校園設施改善",
+    "goal": "建立由生物進行過濾的系統，促進校園綠化並增加休憩空間",
+    "atl": "思考 Thinking、社交 Social、交流 Communication",
+    "context": "全球化和可持續發展"
+  },
+  {
+    "id": 8,
+    "title": "與鳥同行",
+    "categories": "環境生態保育",
+    "atl": "思考 Thinking"
+  },
+  {
+    "id": 9,
+    "title": "月下三桶",
+    "categories": "環境清潔行動、校園設施改善",
+    "goal": "透過計畫讓校園垃圾減少",
+    "context": "個人與文化表達"
+  },
+  {
+    "id": 10,
+    "title": "魚菜共生",
+    "categories": "環境生態保育、永續發展與資源循環",
+    "goal": "用最環保方式維持魚菜共生的永續循環與發展",
+    "atl": "思考 Thinking、自我管理 Self-management、研究 Research",
+    "context": "科學與技術的創新"
+  },
+  {
+    "id": 11,
+    "title": "原生魚居",
+    "categories": "環境生態保育、永續發展與資源循環",
+    "goal": "認識臺灣原生種；清除福壽螺及水中外來種；建立穩定淡水生態；將水池轉為教育示範場域；建立網站推廣；永續生態",
+    "atl": "研究 Research"
+  },
+  {
+    "id": 12,
+    "title": "體三修整",
+    "categories": "校園設施改善、永續發展與資源循環",
+    "goal": "建立廢物再利用的觀念",
+    "atl": "思考 Thinking、研究 Research"
+  },
+  {
+    "id": 13,
+    "title": "禁菸與菸害防治",
+    "categories": "健康與公共政策",
+    "atl": "思考 Thinking、研究 Research",
+    "context": "全球化和可持續發展"
+  },
+  {
+    "id": 14,
+    "title": "網紅產業與永續發展",
+    "categories": "永續發展與資源循環",
+    "goal": "使群眾重視永續問題及對網紅產業的批判性思考，並訪問 YouTuber"
+  },
+  {
+    "id": 15,
+    "title": "淡水客運／指南客運957路線延駛樂群二路計畫",
+    "categories": "交通與公共建設",
+    "goal": "降低通勤風險並提升施工期間大眾運輸服務品質",
+    "atl": "交流 Communication、研究 Research"
+  },
+  {
+    "id": 16,
+    "title": "校園指標系統",
+    "categories": "校園設施改善",
+    "goal": "做出圍繞整個校園的指標系統",
+    "atl": "思考 Thinking、自我管理 Self-management、研究 Research"
+  },
+  {
+    "id": 17,
+    "title": "安德烈·瑞歐訪台計畫",
+    "categories": "文化交流與藝術創作",
+    "goal": "推廣臺灣與全球交流、促進觀光；讓國人理解表演藝術可成為日常；透過音樂促進不同文化與社區理解",
+    "atl": "交流 Communication"
+  },
+  {
+    "id": 18,
+    "title": "操場淨化",
+    "categories": "環境清潔行動、校園設施改善",
+    "goal": "希望協助清掃操場",
+    "atl": "交流 Communication"
+  },
+  {
+    "id": 19,
+    "title": "廚餘箱計畫",
+    "categories": "永續發展與資源循環",
+    "goal": "回收營養午餐廚餘；製作堆肥供小田園利用",
+    "atl": "思考 Thinking、社交 Social、研究 Research"
+  },
+  {
+    "id": 20,
+    "title": "MPCGA",
+    "atl": "思考 Thinking、研究 Research"
+  },
+  {
+    "id": 21,
+    "title": "綠美化校園",
+    "categories": "校園設施改善、環境生態保育",
+    "goal": "改善理二樓教務處旁空地，綠化花圃，種植漂亮且防蚊植物並加上裝飾",
+    "context": "個人與文化表達"
+  },
+  {
+    "id": 22,
+    "title": "海洋外拍攝影",
+    "categories": "環境生態保育、文化交流與藝術創作",
+    "goal": "以紀實攝影記錄海洋垃圾污染與乾淨海岸的差異，讓觀眾理解重要性",
+    "context": "全球化和可持續發展"
+  },
+  {
+    "id": 23,
+    "title": "欄杆新生命－安全維護行動",
+    "categories": "校園設施改善",
+    "goal": "讓欄杆煥然一新"
+  },
+  {
+    "id": 24,
+    "title": "魚菜共生（黃金葛綠廊）",
+    "categories": "環境生態保育、校園設施改善",
+    "goal": "種植黃金葛，待植物延伸至走道，打造綠色森林步道，增加空間舒適感與生命力",
+    "atl": "社交 Social、思考 Thinking"
+  },
+  {
+    "id": 25,
+    "title": "臺灣原生種－交流禮物設計",
+    "categories": "文化交流與藝術創作",
+    "goal": "設計代表學校與臺灣特色的交流禮物，讓外國學生認識臺灣文化，並在未來交流活動沿用",
+    "atl": "自我管理 Self-management、社交 Social、交流 Communication",
+    "context": "科學與技術的創新"
+  },
+  {
+    "id": 26,
+    "title": "Beach Clean-up!",
+    "categories": "環境清潔行動",
+    "goal": "海洋垃圾會傷害海洋生物並影響遊客印象；保持海灘乾淨能保護生態並提供舒適公共空間"
+  },
+  {
+    "id": 27,
+    "title": "大安森林公園清潔行動（Daan Park Clean-up）",
+    "categories": "環境清潔行動",
+    "goal": "讓大安森林公園更乾淨，並鼓勵更多人一起維護周邊環境"
+  },
+  {
+    "id": 28,
+    "title": "海好嗎",
+    "categories": "環境清潔行動、文化交流與藝術創作",
+    "goal": "有組織淨灘清除三大海域廢棄物，並將海廢轉化為藝術作品進行環境教育",
+    "atl": "思考 Thinking、研究 Research"
+  },
+  {
+    "id": 29,
+    "title": "創世紀",
+    "atl": "思考 Thinking、交流 Communication、研究 Research"
+  },
+  {
+    "id": 30,
+    "title": "桌具保護計畫",
+    "categories": "校園設施改善",
+    "goal": "修理被塗鴉或摔裂的桌椅，並宣導桌椅不是玩具，不能任意塗鴉或破壞",
+    "atl": "思考 Thinking、研究 Research"
+  },
+  {
+    "id": 31,
+    "title": "校園生態化",
+    "categories": "環境生態保育、校園設施改善",
+    "goal": "達到校園生態化；使校園成為都市生態跳島；保育原生物種；進行教育推廣",
+    "atl": "自我管理 Self-management、研究 Research"
+  },
+  {
+    "id": 32,
+    "title": "地獄廚房",
+    "categories": "社區關懷與公益服務",
+    "goal": "透過製作甜點與分享活動培養團隊合作、溝通與實作能力，並關懷社區，讓大家分享快樂",
+    "atl": "研究 Research、思考 Thinking"
+  },
+  {
+    "id": 33,
+    "title": "合文創作",
+    "categories": "文化交流與藝術創作",
+    "goal": "美化字體，讓學生主動閱讀",
+    "atl": "社交 Social、思考 Thinking"
+  },
+  {
+    "id": 34,
+    "title": "一時興起",
+    "atl": "思考 Thinking、自我管理 Self-management、交流 Communication"
+  }
+]
