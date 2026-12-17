@@ -22,11 +22,11 @@ async function init(){
  function render(){
   const q=$("project-search").value.trim().toLocaleLowerCase();
   const matches=data.filter(p=>(!q||[p.title,p.categories,p.goal,p.context,p.atl].join(" ").toLocaleLowerCase().includes(q))&&selected(p,"categories","category-filter")&&selected(p,"context","context-filter")&&selected(p,"atl","atl-filter"));
-  matches.sort((a,b)=>$("sort-select").value==="title"?a.title.localeCompare(b.title,"zh-Hant"):a.id-b.id);
+  matches.sort((a,b)=>Number(photos(b).length>0)-Number(photos(a).length>0)||($("sort-select").value==="title"?a.title.localeCompare(b.title,"zh-Hant"):a.id-b.id));
   $("result-count").textContent="顯示 "+matches.length+" / "+data.length+" 組專案";
   $("project-grid").innerHTML=matches.length?matches.map(p=>{
    const images=photos(p);
-   return '<article id="project-'+p.id+'" class="card canva-card" tabindex="0" role="button" aria-label="查看'+esc(p.title)+'詳情" data-project="'+p.id+'">'+(images.length?'<div class="card-photo">'+img(images[0],p.title+"成果海報","card-image")+'</div>':'')+'<div class="card-body"><div class="card-head"><span class="tag canva-tag">'+esc(display(split(p.categories)[0]))+'</span><span class="card-number">PROJECT '+String(p.id).padStart(2,"0")+'</span></div><h3>'+esc(p.title)+'</h3><p class="card-desc canva-text">'+esc(display(p.goal))+'</p><div class="card-meta"><div><b>專案類別</b>　'+esc(display(p.categories))+'</div><div><b>全球背景</b>　'+esc(display(p.context))+'</div></div><div class="card-bottom"><span class="members-count">114 學年度</span><span class="detail-btn">查看詳情 ↗</span></div></div></article>'
+   return '<article id="project-'+p.id+'" class="card canva-card" tabindex="0" role="button" aria-label="查看'+esc(p.title)+'詳情" data-project="'+p.id+'">'+(images.length?'<div class="card-photo">'+img(images[0],p.title+"成果海報","card-image")+'</div>':'')+'<div class="card-body"><div class="card-head"><span class="tag canva-tag">'+esc(display(split(p.categories)[0]))+'</span><span class="card-number">PROJECT '+String(p.id).padStart(2,"0")+'</span></div><h3>'+esc(p.title)+'</h3><p class="card-desc canva-text">'+esc(display(p.goal))+'</p><div class="card-meta"><div><b>專案類別</b>　'+esc(display(p.categories))+'</div><div><b>全球背景</b>　'+esc(display(p.context))+'</div></div><div class="card-bottom"><span class="detail-btn">查看詳情 ↗</span></div></div></article>'
   }).join(''):'<div class="empty">沒有符合條件的專案，請試試其他關鍵字或篩選條件。</div>';
   $("project-grid").querySelectorAll("img").forEach(im=>im.addEventListener("error",()=>im.closest(".card-photo")?.remove()));
  }

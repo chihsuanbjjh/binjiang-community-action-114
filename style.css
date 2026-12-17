@@ -18,7 +18,7 @@ body{touch-action:auto}
 html.modal-open,html.modal-open body{overflow:hidden;overscroll-behavior:none}
 .card{display:flex;flex-direction:column}
 .card-body{display:flex;flex-direction:column;flex:1}
-.card-bottom{margin-top:auto;padding-top:18px}
+.card-bottom{margin-top:auto;padding-top:18px;justify-content:flex-end}
 .card:before{z-index:2;pointer-events:none}
 .card-image{height:auto;aspect-ratio:210/297;object-fit:contain;background:#eee0c4}
 .card-photo{position:relative;background:#eee0c4;border-bottom:2px solid #7e664c}
